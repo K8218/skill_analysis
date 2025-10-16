@@ -1,0 +1,10 @@
+backend/skill/Lib/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.dll
+*.lib
+*.so
+*.db
